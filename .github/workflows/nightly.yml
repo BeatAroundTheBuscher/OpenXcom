@@ -2,7 +2,7 @@ name: Nightly
 on:
   push:
     branches:
-      - test
+      - test_action
 jobs:
   windows: ##test
     name: Windows
